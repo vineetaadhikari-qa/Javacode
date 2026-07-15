@@ -1,0 +1,59 @@
+package module1;
+
+public class IIBProgram {
+
+	   static              //SIB
+       {
+               System.out.println("Static  Initilization Block ");
+       }
+       { //IIB
+               System.out.println("Instance  Initilization Block");
+       }
+       IIBProgram()
+       {
+               System.out.println("Constructor");
+       }
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		System.out.println("Main Method");
+        new IIBProgram();
+	}
+
+}
+
+
+
+/*package module2;
+
+public class IIBProgram 
+{
+          static              //SIB
+        {
+                System.out.println("Static  Initilization Block ");
+        }
+          static              //SIB
+                {
+                        System.out.println("Static  Initilization Block 2");
+                }
+        { //IIB
+                System.out.println("Instance  Initilization Block");
+        }
+        { //IIB
+                System.out.println("Instance  Initilization Block 2");
+        }
+        IIBProgram()
+        {
+                System.out.println("Constructor");
+        }
+        IIBProgram(int a)
+        {
+                System.out.println("Constructor 2");
+        }
+        public static void main(String[] args)  //MAIN METHOD
+        {
+                System.out.println("Main Method");
+                new IIBProgram();
+                new IIBProgram(100);
+
+        }
+} */
